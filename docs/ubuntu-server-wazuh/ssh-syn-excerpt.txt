@@ -1,0 +1,22 @@
+06:28:41.781084 IP 192.168.56.1.33624 > 192.168.56.10.22: Flags [S], seq 2949130681, win 64240, options [mss 1460,sackOK,TS val 1412272278 ecr 0,nop,wscale 10], length 0
+06:28:41.781440 IP 192.168.56.10.22 > 192.168.56.1.33624: Flags [S.], seq 542616885, ack 2949130682, win 65160, options [mss 1460,sackOK,TS val 3472826480 ecr 1412272278,nop,wscale 8], length 0
+06:28:45.659178 IP 192.168.56.1.33640 > 192.168.56.10.22: Flags [S], seq 2926974196, win 64240, options [mss 1460,sackOK,TS val 1661426727 ecr 0,nop,wscale 10], length 0
+06:28:45.659299 IP 192.168.56.10.22 > 192.168.56.1.33640: Flags [S.], seq 780036806, ack 2926974197, win 65160, options [mss 1460,sackOK,TS val 1342760209 ecr 1661426727,nop,wscale 8], length 0
+06:28:48.451415 IP 192.168.56.1.46210 > 192.168.56.10.22: Flags [S], seq 521009309, win 64240, options [mss 1460,sackOK,TS val 3460883924 ecr 0,nop,wscale 10], length 0
+06:28:48.451507 IP 192.168.56.10.22 > 192.168.56.1.46210: Flags [S.], seq 445543492, ack 521009310, win 65160, options [mss 1460,sackOK,TS val 426618622 ecr 3460883924,nop,wscale 8], length 0
+06:28:51.255940 IP 192.168.56.1.46218 > 192.168.56.10.22: Flags [S], seq 1180935761, win 64240, options [mss 1460,sackOK,TS val 2099435291 ecr 0,nop,wscale 10], length 0
+06:28:51.256055 IP 192.168.56.10.22 > 192.168.56.1.46218: Flags [S.], seq 4264304612, ack 1180935762, win 65160, options [mss 1460,sackOK,TS val 271373484 ecr 2099435291,nop,wscale 8], length 0
+06:28:59.164680 IP 192.168.56.1.44488 > 192.168.56.10.22: Flags [S], seq 1927815479, win 64240, options [mss 1460,sackOK,TS val 3892728301 ecr 0,nop,wscale 10], length 0
+06:28:59.164808 IP 192.168.56.10.22 > 192.168.56.1.44488: Flags [S.], seq 984458082, ack 1927815480, win 65160, options [mss 1460,sackOK,TS val 4008008098 ecr 3892728301,nop,wscale 8], length 0
+06:29:05.153661 IP 192.168.56.1.44498 > 192.168.56.10.22: Flags [S], seq 1672818613, win 64240, options [mss 1460,sackOK,TS val 2970725630 ecr 0,nop,wscale 10], length 0
+06:29:05.153757 IP 192.168.56.10.22 > 192.168.56.1.44498: Flags [S.], seq 2650439812, ack 1672818614, win 65160, options [mss 1460,sackOK,TS val 2891261191 ecr 2970725630,nop,wscale 8], length 0
+06:29:10.702367 IP 192.168.56.1.49688 > 192.168.56.10.22: Flags [S], seq 3507745196, win 64240, options [mss 1460,sackOK,TS val 2055839828 ecr 0,nop,wscale 10], length 0
+06:29:10.702492 IP 192.168.56.10.22 > 192.168.56.1.49688: Flags [S.], seq 1115594007, ack 3507745197, win 65160, options [mss 1460,sackOK,TS val 1587911837 ecr 2055839828,nop,wscale 8], length 0
+06:29:28.076507 IP 192.168.56.1.58582 > 192.168.56.10.22: Flags [S], seq 2598984909, win 64240, options [mss 1460,sackOK,TS val 3977797079 ecr 0,nop,wscale 10], length 0
+06:29:28.076626 IP 192.168.56.10.22 > 192.168.56.1.58582: Flags [S.], seq 2093068902, ack 2598984910, win 65160, options [mss 1460,sackOK,TS val 4275701005 ecr 3977797079,nop,wscale 8], length 0
+06:29:51.808511 IP 192.168.56.1.47332 > 192.168.56.10.22: Flags [S], seq 3732394104, win 64240, options [mss 1460,sackOK,TS val 502218065 ecr 0,nop,wscale 10], length 0
+06:29:51.808649 IP 192.168.56.10.22 > 192.168.56.1.47332: Flags [S.], seq 1857568469, ack 3732394105, win 65160, options [mss 1460,sackOK,TS val 921288840 ecr 502218065,nop,wscale 8], length 0
+06:30:11.670683 IP 192.168.56.1.43558 > 192.168.56.10.22: Flags [S], seq 1507994346, win 64240, options [mss 1460,sackOK,TS val 1156320683 ecr 0,nop,wscale 10], length 0
+06:30:11.670798 IP 192.168.56.10.22 > 192.168.56.1.43558: Flags [S.], seq 23199540, ack 1507994347, win 65160, options [mss 1460,sackOK,TS val 2702016989 ecr 1156320683,nop,wscale 8], length 0
+06:31:03.864908 IP 192.168.56.1.54482 > 192.168.56.10.22: Flags [S], seq 210393507, win 64240, options [mss 1460,sackOK,TS val 907025200 ecr 0,nop,wscale 10], length 0
+06:31:03.865196 IP 192.168.56.10.22 > 192.168.56.1.54482: Flags [S.], seq 3698375451, ack 210393508, win 65160, options [mss 1460,sackOK,TS val 3000400870 ecr 907025200,nop,wscale 8], length 0

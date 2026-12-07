@@ -1,0 +1,27 @@
+# Secrets and credentials
+.env
+*.env
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+**/wazuh_indexer_ssl_certs/
+**/wazuh_dashboard_certs/
+**/wazuh_manager_certs/
+
+# Wazuh Docker configs that may contain passwords
+single-node/docker-compose.override.yml
+**/wazuh.yml
+**/internal_users.yml
+
+# Raw captures and exports (use short excerpts in docs/ instead)
+*.pcap
+*.pcapng
+*.sqlite
+*.db
+
+# Misc
+__pycache__/
+*.log
+.DS_Store
