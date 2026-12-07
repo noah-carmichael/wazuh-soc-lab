@@ -1,0 +1,14 @@
+# Secrets and local config
+.env
+
+# Data from your own machines
+*.db
+out/
+out-*/
+demo-out/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

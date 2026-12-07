@@ -89,4 +89,29 @@ Detection only, no blocking.
 ## Evidence in this repo
 `docs/` holds the screenshots and excerpts referenced above: baseline and post-fix SCA, vulnerability dashboards before and after, the failed-logon and lockout alerts, the rule 5712 detail, and the SSH capture excerpt with the matching `auth.log` lines. Full packet captures aren't committed.
 
+
 Capture timestamps are local time and auth.log is UTC (5 hours ahead)
+
+
+
+# wazuh-report
+ 
+A Python tool that turns Wazuh data into prioritized engineering tickets and a slide deck using AI, then checks on the next scan whether each fix moved its number.
+ 
+**How it works**
+- `collect` pulls findings, failed configuration checks and alerts from the Wazuh API and indexer into SQLite (one stored run per scan).
+- Rule-based detectors compute the candidates for five topics: patching, configuration, detection, OS lifecycle and data quality. Every figure comes from the data.
+- A local model (Ollama) picks one candidate per topic from the ranked shortlist and writes a short rationale. If it is unavailable or answers badly, the rule-based pick is used.
+- `report` writes markdown tickets (each with a baseline number) and a PowerPoint deck. `verify` re-measures old tickets against the newest scan.
+ 
+**Run it**
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python -m wazuh_report demo                       # sample data, no Wazuh needed
+ 
+cp .env.example .env                              # add your Wazuh passwords (git-ignored)
+python -m wazuh_report collect
+python -m wazuh_report report --narrator ollama --model <model>   # drop the flags for no AI
+python -m wazuh_report verify
+```
